@@ -30,7 +30,7 @@
     "radix-ui": "^1.6.7",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-router-dom": "^7.18.3",
+    "react-router-dom": "^7.18.7",
     "recharts": "^3.10.1",
     "shadcn": "^4.21.0",
     "swagger-ui-react": "5.33.1",
